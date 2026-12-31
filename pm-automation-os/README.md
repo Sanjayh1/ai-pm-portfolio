@@ -10,7 +10,7 @@ A toolkit of Claude prompts and templates for recurring product management work.
 | Workflow | The steps must run in a fixed order | Launch checklist |
 | Sub-agent | The work needs a second, separate check | PRD draft review |
 
-**What's inside:** 12 loops, 6 prompts, 3 filled goal examples, a map of 20 PM tasks, and fictional demo data.
+**What's inside:** 12 loops, 6 prompts, 3 filled goal examples, a [map of 20 PM tasks](https://github.com/Sanjayh1/PM-automation-OS/blob/main/20-tasks-map.md), and fictional demo data.
 
 # Case study: is the weekly business review ready to send?
 
@@ -52,6 +52,6 @@ Example: the metrics showed 26 support tickets and the log listed 25. That gets 
 
 ## Who did what
 
-I ran the new-chat and incognito tests and reviewed the results. Claude did the analysis, compared the runs, and drafted the rule change. The original toolkit came from the PM Automation ([landpmjob.com](https://landpmjob.com)).
+I ran the new-chat and incognito tests and reviewed the results. Claude did the analysis, compared the runs, and drafted the rule change. The original toolkit, including this loop, came from the PM Automation ([landpmjob.com](https://landpmjob.com)).
 
 [Full run notes](https://github.com/Sanjayh1/PM-automation-OS/blob/main/examples/weekly-business-review/run-notes.md) · [Final review](https://github.com/Sanjayh1/PM-automation-OS/blob/main/examples/weekly-business-review/wbr-2026-08-03.md)

@@ -14,6 +14,12 @@ Each folder covers one project: what it does, the tech stack and why, the non-ob
 
 More projects added as they ship.
 
+### Agent evaluation
+
+| Project | What I tested | Result | Repo |
+|---|---|---|---|
+| [PM Automation OS](pm-automation-os/README.md) | Whether an AI-written weekly business review makes a consistent decision about when it's ready to send | Same main finding in all four runs, but different send decisions. Traced to a vague rule, which was rewritten and retested once | [PM-automation-OS](https://github.com/Sanjayh1/PM-automation-OS) |
+
 ### About
 
 Senior PM/TPM background in AI/ML platforms — currently building hands-on with agentic coding tools (Claude Code) to pair product judgment with real, shipped implementation. Each case study here documents the actual build process: PRD → architecture decisions → implementation → security review → deployment, including the parts that didn't go smoothly the first time.

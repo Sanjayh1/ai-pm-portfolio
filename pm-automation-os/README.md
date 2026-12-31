@@ -26,8 +26,10 @@ I tested the loop that writes a weekly business review from metrics data, then d
 | 2 | New chat, able to search the first | Send |
 | 3 | Incognito chat | **Hold** |
 | 4 | Incognito chat, new rule, two more files | Send, with flags |
+| 5 to 7 | Fresh sessions, same rule and files as run 4 | Send, with flags (all 3) |
+| 8 and 9 | Fresh sessions, one planted error each | **Hold** (both) |
 
-All four runs reached the same main finding: creator payouts fell while viewing grew, and the explanation in the data didn't fit the numbers. They disagreed on whether the review was ready.
+The first three runs reached the same main finding: creator payouts fell while viewing grew, and the explanation in the data didn't fit the numbers. They disagreed on whether the review was ready.
 
 ## The cause
 
@@ -43,15 +45,27 @@ The prompt said to hold the review "if any number can't be sourced", but never d
 
 Example: the metrics showed 26 support tickets and the log listed 25. That gets a flag, because the conclusion doesn't change.
 
+## Results
+
+**The rewritten rule made the right call in 6 of 6 runs. The original rule split 2 to 1 on the same metrics.**
+
+| Test | Original rule | Rewritten rule |
+|---|---|---|
+| Clean data, should send | 2 of 3 | 4 of 4 |
+| Planted error, should hold | Not tested | 2 of 2 |
+
+The planted errors were a metrics file for the wrong week, and a payout ledger that turned a 2.6% drop into a 7.3% rise.
+
+This is a small test on one fictional dataset. The original rule was also tested with fewer files, so the comparison isn't exact.
+
 ## What I'd do next
 
-- Repeat the new rule on identical files. It has been tested once, and that run also had more source files.
+- Try subtler errors. Both planted ones were clear-cut.
 - Do the arithmetic in code, not in the model.
-- Add planted errors to measure what the checks miss.
 - Test the loop's memory with a second week of data.
 
 ## Who did what
 
-I ran the new-chat and incognito tests and reviewed the results. Claude did the analysis, compared the runs, and drafted the rule change. The original toolkit, including this loop, came from the PM Automation ([landpmjob.com](https://landpmjob.com)).
+I ran the new-chat and incognito tests, directed the later ones, and reviewed the results. Claude did the analysis, drafted the rule change, and ran the last five tests. The original toolkit, including this loop, came from the PM Automation webinar ([landpmjob.com](https://landpmjob.com)).
 
 [Full run notes](https://github.com/Sanjayh1/PM-automation-OS/blob/main/examples/weekly-business-review/run-notes.md) · [Final review](https://github.com/Sanjayh1/PM-automation-OS/blob/main/examples/weekly-business-review/wbr-2026-08-03.md)

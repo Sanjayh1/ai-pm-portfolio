@@ -14,11 +14,6 @@ Each folder covers one project: what it does, the tech stack and why, the non-ob
 
 More projects added as they ship.
 
-### PM automation
-
-| Project | Description | What I added | Repo |
-|---|---|---|---|
-| [PM Automation OS](pm-automation-os/README.md) | Toolkit of Claude prompts, goals, and recurring loops for PM work such as weekly business reviews, interview synthesis, backlog triage, and competitor monitoring. Maps 20 common tasks to the type of automation that fits. Based on a PM automation webinar | Tested the weekly business review loop over four runs, found inconsistent send decisions, and retested with a clearer rule | [PM-automation-OS](https://github.com/Sanjayh1/PM-automation-OS) |
 ### About
 
 Senior PM/TPM background in AI/ML platforms — currently building hands-on with agentic coding tools (Claude Code) to pair product judgment with real, shipped implementation. Each case study here documents the actual build process: PRD → architecture decisions → implementation → security review → deployment, including the parts that didn't go smoothly the first time.

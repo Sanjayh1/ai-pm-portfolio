@@ -52,6 +52,6 @@ Example: the metrics showed 26 support tickets and the log listed 25. That gets 
 
 ## Who did what
 
-I ran the new-chat and incognito tests and reviewed the results. Claude did the analysis, compared the runs, and drafted the rule change. The original loop came from the PM Automation webinar ([landpmjob.com](https://landpmjob.com)).
+I ran the new-chat and incognito tests and reviewed the results. Claude did the analysis, compared the runs, and drafted the rule change. The original toolkit came from the PM Automation ([landpmjob.com](https://landpmjob.com)).
 
 [Full run notes](https://github.com/Sanjayh1/PM-automation-OS/blob/main/examples/weekly-business-review/run-notes.md) · [Final review](https://github.com/Sanjayh1/PM-automation-OS/blob/main/examples/weekly-business-review/wbr-2026-08-03.md)

@@ -1,6 +1,20 @@
-# PM Automation OS: testing when an AI report is ready to send
+# PM Automation OS
 
-I tested a Claude loop that writes a weekly business review from metrics data, then decides whether the review is ready to send or needs a person to look first.
+A toolkit of Claude prompts and templates for recurring product management work. The idea behind it is that not every task needs an agent, so it matches each task to the simplest automation that fits.
+
+| Type | Use it when | PM example |
+|---|---|---|
+| Scheduled task | It runs at a set time and needs no memory | Morning meeting brief |
+| Goal | You can write down what done looks like | Interview synthesis |
+| Loop | It needs to remember the last run | Weekly business review |
+| Workflow | The steps must run in a fixed order | Launch checklist |
+| Sub-agent | The work needs a second, separate check | PRD draft review |
+
+**What's inside:** 12 loops, 6 prompts, 3 filled goal examples, a map of 20 PM tasks, and fictional demo data.
+
+# Case study: is the weekly business review ready to send?
+
+I tested the loop that writes a weekly business review from metrics data, then decides whether it's ready to send or needs a person to look first.
 
 **Scope:** manual tests on fictional data. Nothing was scheduled or posted.
 
